@@ -8,10 +8,12 @@ Cucumber/RSpec
 * Go for simple descriptions of tests
 * Stub out random behaviour
 * Avoid testing if something responds to a method
-* Avoid vacuous tests
+* Avoid vacuous tests + 
 * Ensure cucumber steps use correct variables
 * Leave expectations to cucumber Then blocks
 * stub out random behaviour
+* Instead of testing that it is not nil, you could give an array of possible values and check that it responds with one of those values.
+* Use before blocks to DRY out code
 
 
 Code

@@ -1,6 +1,7 @@
 Cucumber/RSpec
 
 * Indent consistently +
+* Avoid vacuous tests + 
 * Ensure feature files are in feature directory, not support
 * Prefer more specific click_button or click_link to click_on
 * Prefer rspec expect syntax over should syntax
@@ -8,7 +9,6 @@ Cucumber/RSpec
 * Go for simple descriptions of tests
 * Stub out random behaviour
 * Avoid testing if something responds to a method
-* Avoid vacuous tests + 
 * Ensure cucumber steps use correct variables
 * Leave expectations to cucumber Then blocks
 * stub out random behaviour
@@ -24,17 +24,16 @@ Code
 * Use the simplest code possible (i.e. avoid redundant code that does nothing) + 
 * No presentation logic in controller or in business objects + 
 * Remove anything that is not being used + 
+* Avoid attr_accessor where possible, but use to shorten code where necessary + 
 * Use sessions or global in Sinatra but not both
 * Avoid vacuous wrapper classes
 * Avoid adding objects to session - prefer ids due to restricted session space
 * Rescue specific errors, not general ones
 * Avoid get_ prefix on ruby methods
-
 * Prefer to use the private keyword once
 * Prefer to not raise exceptions except for exceptional behaviour
 * font tags are evil
 * Don't copy paste
-* Avoid attr_accessor where possible, but use to shorten code where necessary + 
 * Avoid vacuous assignments `def initialize; @name = name`
 * Avoid combination of attr_reader and separate reader method
 * Lower case for symbols
@@ -42,8 +41,6 @@ Code
 * Use attr_* methods to DRY out code
 * Avoid assigning dummy vars to objects, i.e. no need to pass in a symbol when variable can be set later
 * Indent correctly
-
-
 
 HTML
 

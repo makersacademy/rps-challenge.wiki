@@ -1,34 +1,45 @@
 Cucumber/RSpec
 
+* Indent consistently +
 * Ensure feature files are in feature directory, not support
-* Indent consistently
 * Prefer more specific click_button or click_link to click_on
 * Prefer rspec expect syntax over should syntax
 * Separate out features correctly
 * Go for simple descriptions of tests
 * Stub out random behaviour
 * Avoid testing if something responds to a method
+* Avoid vacuous tests
+* Ensure cucumber steps use correct variables
+* Leave expectations to cucumber Then blocks
+* stub out random behaviour
 
 
 Code
 
-* Looking up winning combination can be done through nested hash --> go to classes for Rock, Paper, Scissor? (either way avoid case statements or lots of elsif)
 * No need to initialize vars to nil or to empty hashes in other methods +++
-* Remove anything that is not being used
+* Minimise logic in the controller +++ 
+* Looking up winning combination can be done through nested hash --> go to classes for Rock, Paper, Scissor? (either way avoid case statements or lots of elsif) +
+* Use the simplest code possible (i.e. avoid redundant code that does nothing) + 
+* No presentation logic in controller or in business objects + 
+* Remove anything that is not being used + 
 * Use sessions or global in Sinatra but not both
-* Minimize logic in the controller + 
 * Avoid vacuous wrapper classes
 * Avoid adding objects to session - prefer ids due to restricted session space
 * Rescue specific errors, not general ones
 * Avoid get_ prefix on ruby methods
-* Use the simplest code possible
+
 * Prefer to use the private keyword once
 * Prefer to not raise exceptions except for exceptional behaviour
 * font tags are evil
 * Don't copy paste
-* Avoid attr_accessor where possible, but use to shorten code where necessary
-* Avoid vacuous assignments  `def initialize; @name = name`
+* Avoid attr_accessor where possible, but use to shorten code where necessary + 
+* Avoid vacuous assignments `def initialize; @name = name`
+* Avoid combination of attr_reader and separate reader method
 * Lower case for symbols
+* Avoid instance variables where unecessary
+* Use attr_* methods to DRY out code
+* Avoid assigning dummy vars to objects, i.e. no need to pass in a symbol when variable can be set later
+* Indent correctly
 
 
 

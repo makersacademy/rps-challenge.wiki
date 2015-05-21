@@ -31,6 +31,7 @@ Cucumber/RSpec
 * Use before blocks to DRY out code
 * Prefer to not raise exceptions except for exceptional behaviour
 * Don't copy-paste
+* calling a unit test a feature test
 
 
 Code

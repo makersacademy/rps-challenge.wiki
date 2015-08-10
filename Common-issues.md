@@ -13,6 +13,6 @@ Although you do not need to test all possible combinations, your feature tests s
 to ensure the user interface logic is correct.
 
 ### Including presentation strings in business logic layer
-Your `Game` class (or similar) should not return presentation strings like `"Congratulations - you won!"`.  This is a presentation concern and should be handled in another layer of code.  Instead, return representative codes, such as `:win` and `:draw` from the `Game` class which can be translated by the presentation layer.
+Your `Game` class (or similar) should not return presentation strings like `"Congratulations - you won!"`.  This is a presentation concern and should be handled in another layer of code (**separation of concerns**).  Instead, return representative codes, such as `:win` and `:draw` from the `Game` class which can be translated by the presentation layer.
 
-This approach makes it possible to change the presentation layer (e.g. to add support for a different language) without changing the lower-level code (open/closed principle).
+This approach makes it possible to change the presentation layer (e.g. to add support for a different language) without changing the lower-level code (**open/closed principle**).

@@ -16,3 +16,24 @@ to ensure the user interface logic is correct.
 Your `Game` class (or similar) should not return presentation strings like `"Congratulations - you won!"`.  This is a presentation concern and should be handled in another layer of code (**separation of concerns**).  Instead, return representative codes, such as `:win` and `:draw` from the `Game` class which can be translated by the presentation layer.
 
 This approach makes it possible to change the presentation layer (e.g. to add support for a different language) without changing the lower-level code (**open/closed principle**).
+
+### Use of `if/elsif` conditionals for business logic
+Long `if` and `elsif` trees are very difficult to read and nested `if` statements require too much working memory for a reader to quickly scan.
+
+There are a number of approaches to the game logic of Rock Paper Scissors,  e.g.:
+
+- Use a hash to map the rules:
+`
+rules = { rock: scissors,
+          paper: :rock,
+          scissors: :paper }
+`
+or for RPSLS:
+`
+rules = { rock: [scissors, lizard],
+          paper: [:rock, :spock],
+          scissors: [:paper, :lizard],
+          lizard: [:paper, :spock],
+          spock: [:rock, :scissors}
+`
+- Use individual classes for each weapon (i.e. `Rock`, 'Paper` etc.) with a `beats?` or similar method that takes another weapon as a parameter.

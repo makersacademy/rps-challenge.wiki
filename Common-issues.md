@@ -56,9 +56,14 @@ Then 4 new objects will be created every time you call `weapons`.  Use a constan
 WEAPONS = [:rock, :paper, :scissors]
 ```
 ### Inconsistent file naming
-Ruby class files should be named with the snake_case version of the class name.  hence:
+Ruby class files should be named with the snake_case version of the class name.  Class names should be PascalCase.  Hence:
+#### Good
 
 - `class Rps` -> `rps.rb`
-- `class RpsWeb` -> `rps_web`
+- `class RpsWeb` -> `rps_web.rb`
+#### Bad
+
+- `class RPS_web` -> `rps_web.rb`
+- `class RpsWeb` -> `rps.rb`
 
 Note, naming conventions tend to prefer acronyms to be 'wordified' i.e.  `RPS` becomes `Rps` or `rps` as appropriate.

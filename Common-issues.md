@@ -78,5 +78,5 @@ Sending a `POST` to `/result` implies that you are _setting_ the result rather t
 ### Calling business logic from the view
 It is the controller's responsibility to pass the player's weapon to the game and get the result.  Use instance variables or helper methods to represent or convert this result for rendering in the view.
 
-### Fat controllers or (even worse) logic in your views
-Game logic should be executed in your lib files. You should minimise the amount of ruby code in your views by pulling the logic back to the controller. You should minimise the amount of logic in the controller by extracting it to the lib files. This helps to ensure your code is testable, maintainable and reusable.
+### Fat controllers
+Game logic should be executed in your lib files. You should minimise the amount of logic in the controller by extracting it to the lib files. This helps to ensure your code is testable, maintainable and reusable.

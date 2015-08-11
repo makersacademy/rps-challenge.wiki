@@ -80,3 +80,6 @@ It is the controller's responsibility to pass the player's weapon to the game an
 
 ### Fat controllers
 Game logic should be executed in your lib files. You should minimise the amount of logic in the controller by extracting it to the lib files. This helps to ensure your code is testable, maintainable and reusable.
+
+### Cleaning the global variable in a `before` block
+By doing this, you are modifying the code before you execute any steps - how do you know the code works in an unmodified state? Better to 'clean' the global variable _after_ each test.

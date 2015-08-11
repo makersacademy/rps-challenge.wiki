@@ -67,3 +67,12 @@ Ruby class files should be named with the snake_case version of the class name. 
 - `class RpsWeb` -> `rps.rb`
 
 Note, naming conventions tend to prefer acronyms to be 'wordified' i.e.  `RPS` becomes `Rps` or `rps` as appropriate.
+
+### Defining weapons in more than one place
+Don't Repeat Yourself (DRY)!  The list of available weapons should be defined in only one place.  It can be passed around or referenced or injected, but not duplicated!
+
+### POSTing to `/result`
+Sending a `POST` to `/result` implies that you are _setting_ the result rather than submitting a go.  `/play` would be better.
+
+### Calling business logic from the view
+It is the controller's responsibility to pass the player's weapon to the game and get the result.  Use instance variables or helper methods to represent or convert this result for rendering in the view.

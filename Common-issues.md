@@ -61,6 +61,7 @@ Ruby class files should be named with the snake_case version of the class name. 
 
 - `class Rps` -> `rps.rb`
 - `class RpsWeb` -> `rps_web.rb`
+
 #### Bad
 
 - `class RPS_web` -> `rps_web.rb`

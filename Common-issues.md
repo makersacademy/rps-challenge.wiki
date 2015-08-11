@@ -23,17 +23,17 @@ Long `if` and `elsif` trees are very difficult to read and nested `if` statement
 There are a number of approaches to the game logic of Rock Paper Scissors,  e.g.:
 
 - Use a hash to map the rules:
-`
+```
 rules = { rock: scissors,
           paper: :rock,
           scissors: :paper }
-`
+```
 or for RPSLS:
-`
+```
 rules = { rock: [scissors, lizard],
           paper: [:rock, :spock],
           scissors: [:paper, :lizard],
           lizard: [:paper, :spock],
           spock: [:rock, :scissors}
-`
+```
 - Use individual classes for each weapon (i.e. `Rock`, 'Paper` etc.) with a `beats?` or similar method that takes another weapon as a parameter.

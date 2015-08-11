@@ -34,6 +34,30 @@ rules = { rock: [scissors, lizard],
           paper: [:rock, :spock],
           scissors: [:paper, :lizard],
           lizard: [:paper, :spock],
-          spock: [:rock, :scissors}
+          spock: [:rock, :scissors] }
 ```
 - Use individual classes for each weapon (i.e. `Rock`, 'Paper` etc.) with a `beats?` or similar method that takes another weapon as a parameter.
+
+### Not encapsulating the 'computer' in a separate class
+By creating a `Computer` class, you can take advantage of duck-typing in the game class.  The game does not need to know if it's comparing two players or one player vs a computer or even two computers!
+
+### Using global variables
+You may use _one_ and only one global variable or class variable to store the game.  All other objects should be referenced within the game if necessary.
+
+### Not storing the weapons in a constant
+If you have something like this:
+```
+def weapons
+  ['Rock', 'Paper', 'Scissors']
+end
+```
+Then 4 new objects will be created every time you call `weapons`.  Use a constant with symbols instead:
+```
+WEAPONS = [:rock, :paper, :scissors]
+```
+### Inconsistent file naming
+Ruby class files should be named with the snake-case version of the class name.  hence:
+
+- `class Rps` -> `rps.rb`
+- `class RpsWeb` -> `rps_web`
+Note, naming conventions tend to prefer acronyms to be 'wordified' i.e.  `RPS` becomes `Rps` or `rps` as appropriate.

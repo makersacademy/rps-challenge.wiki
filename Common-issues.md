@@ -70,6 +70,11 @@ Ruby class files should be named with the snake_case version of the class name. 
 
 Note, naming conventions tend to prefer acronyms to be 'wordified' i.e.  `RPS` becomes `Rps` or `rps` as appropriate.
 
+### Inconsistent routing and route naming
+Routes should not have dual purposes.  Each discrete action of your programme should have its own dedicated route (N.B. the route comprises both the verb and the path).
+
+The preferred convention for naming routes is snake_case, e.g. `new_game` over `NewGame`.
+
 ### Defining weapons in more than one place
 Don't Repeat Yourself (DRY)!  The list of available weapons should be defined in only one place.  It can be passed around or referenced or injected, but not duplicated!
 

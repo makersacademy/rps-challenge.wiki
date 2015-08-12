@@ -10,6 +10,7 @@ Although you do not need to test all possible combinations, your feature tests s
 - a win
 - a loss
 - and a draw.
+
 to ensure the user interface logic is correct.
 
 ### Including presentation strings in business logic layer
@@ -36,7 +37,7 @@ rules = { rock: [scissors, lizard],
           lizard: [:paper, :spock],
           spock: [:rock, :scissors] }
 ```
-- Use individual classes for each weapon (i.e. `Rock`, 'Paper` etc.) with a `beats?` or similar method that takes another weapon as a parameter.
+- Use individual classes for each weapon (i.e. `Rock`, `Paper` etc.) with a `beats?` or similar method that takes another weapon as a parameter.
 
 ### Not encapsulating the 'computer' in a separate class
 By creating a `Computer` class, you can take advantage of duck-typing in the game class.  The game does not need to know if it's comparing two players or one player vs a computer or even two computers!

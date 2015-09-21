@@ -89,3 +89,6 @@ Game logic should be executed in your lib files. You should minimise the amount 
 
 ### Cleaning the global variable in a `before` block
 By doing this, you are modifying the code before you execute any steps - how do you know the code works in an unmodified state? Better to 'clean' the global variable _after_ each test.
+
+### Not initialising capybara correctly
+Don't forget to add `Capybara.app = MyRackApp` or similar. You can use generators such as `rspec-sinatra init myApp lib/myapp.rb` but beware that the spec_helper will be overwritten, so you may want to save all the CI first.

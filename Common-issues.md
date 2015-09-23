@@ -42,6 +42,9 @@ rules = { rock: [scissors, lizard],
 ### Not encapsulating the 'computer' in a separate class
 By creating a `Computer` class, you can take advantage of duck-typing in the game class.  The game does not need to know if it's comparing two players or one player vs a computer or even two computers!
 
+### Encapsulating the computer into a separate class, but not making it a duck type with Player
+The game does not need to know if it's comparing two players or one player vs a computer or even two computers. Computer and Player should share the same interface, so that one can be substituted for another.
+
 ### Using global variables
 You may use _one_ and only one global variable or class variable to store the game.  All other objects should be referenced within the game if necessary.
 

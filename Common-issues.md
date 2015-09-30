@@ -25,7 +25,7 @@ There are a number of approaches to the game logic of Rock Paper Scissors,  e.g.
 
 - Use a hash to map the rules:
 ```
-rules = { rock: scissors,
+rules = { rock: :scissors,
           paper: :rock,
           scissors: :paper }
 ```
